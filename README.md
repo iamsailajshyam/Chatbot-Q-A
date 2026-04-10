@@ -1,99 +1,102 @@
-# **🔍 Chat Search - AI-Powered Chat Retrieval System**  
+# **🔍 Chat Search - AI-Powered Chat Retrieval System**
 
-![GitHub Repo Size](https://img.shields.io/github/repo-size/niladrighosh03/Searcher-in-Chatbot)  
-![Python Version](https://img.shields.io/badge/python-3.12+-yellow)  
-
-🚀 **Chat Search** is an AI-powered system that allows users to **search, retrieve, and display past chat conversations** efficiently. It utilizes **ChromaDB** for fast search operations and integrates AI-based responses for seamless interaction.  
+🚀 **Chat Search** is an AI-powered system developed by **Sailaj** that allows users to **search, retrieve, and display past chat conversations** efficiently. It uses **ChromaDB** for fast search operations and integrates AI-based responses for a smooth and intelligent user experience.
 
 ---
 
-## **📌 Features**  
-✅ **Search Chats Instantly** – Retrieve past conversations with **keyword-based search**.  
-✅ **AI-Powered Interaction** – Integrates **Gemini AI** for intelligent responses.  
-✅ **YouTube Transcript Search** – Supports **YouTube video transcripts** for enhanced Q&A.  
-✅ **Streamlit UI** – A **modern & interactive** web-based interface for smooth navigation.  
-✅ **Persistent Storage** – Uses **ChromaDB** for fast and efficient chat storage.  
+## **📌 Features**
+
+✅ **Search Chats Instantly** – Retrieve past conversations using **keyword-based search**
+✅ **AI-Powered Interaction** – Integrated with **Gemini AI** for smart responses
+✅ **YouTube Transcript Search** – Supports Q&A from **YouTube video transcripts**
+✅ **Streamlit UI** – Clean and interactive **web-based interface**
+✅ **Persistent Storage** – Efficient chat storage using **ChromaDB**
 
 ---
 
-## **🛠️ Tech Stack**  
-- **Python 3.12+** 🐍  
-- **Streamlit** (Web UI) 🎨  
-- **ChromaDB** (Vector Search Engine) 🔍  
-- **Gemini AI** (AI Response Generator) 🤖  
+## **🛠️ Tech Stack**
+
+* **Python 3.12+** 🐍
+* **Streamlit** 🎨
+* **ChromaDB** 🔍
+* **Gemini AI** 🤖
 
 ---
 
-## **📂 Project Structure**  
+## **📂 Project Structure**
 
 ```
 Searcher-in-Chatbot/
-│── chroma_db_/          # Database storage
+│── chroma_db_/          
 │── data/
-│   ├── search.py        # Search logic for chats
-│   ├── store.py         # Data storage handler
+│   ├── search.py        
+│   ├── store.py         
 │── design/
-│   ├── bar.py           # Sidebar UI components
-│   ├── chat.py          # Chat handling logic
-│   ├── display_chat.py  # Display fetched chat history
-│   ├── gemini.py        # AI interaction module
-│   ├── youtube_qna.py   # YouTube transcript processing
-│── app.py               # Main Streamlit application
-│── requirements.txt     # Required Python dependencies
-│── .gitignore           # Ignore unnecessary files
-│── README.md            # Project documentation
+│   ├── bar.py           
+│   ├── chat.py          
+│   ├── display_chat.py  
+│   ├── gemini.py        
+│   ├── youtube_qna.py   
+│── app.py               
+│── requirements.txt     
+│── .gitignore           
+│── README.md            
 ```
 
 ---
 
-## **🚀 Installation & Setup**  
+## **🚀 Installation & Setup**
 
 ### **1️⃣ Clone the Repository**
+
 ```bash
 git clone https://github.com/niladrighosh03/Searcher-in-Chatbot.git
 cd Searcher-in-Chatbot
 ```
 
-### **2️⃣ Create a Virtual Environment**  
+### **2️⃣ Create a Virtual Environment**
+
 ```bash
 python -m venv .venv
-source .venv/bin/activate  # For macOS/Linux
+source .venv/bin/activate   # macOS/Linux
 # OR
-.venv\Scripts\activate  # For Windows
+.venv\Scripts\activate      # Windows
 ```
 
-### **3️⃣ Install Dependencies**  
+### **3️⃣ Install Dependencies**
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### **4️⃣ Run the Application**  
+### **4️⃣ Run the Application**
+
 ```bash
 streamlit run app.py
 ```
 
 ---
 
-## **🖥️ Usage Guide**  
-1. **Enter a keyword** in the **Search Chat** box to find past conversations.  
-2. **Click on a retrieved chat** to view its full conversation.  
-3. **If YouTube transcript search is enabled**, enter the YouTube URL and ask questions.  
-4. **Use AI responses** to get context-based answers.  
+## **🖥️ Usage Guide**
+
+1. Enter a keyword in the **Search Chat** box
+2. Click on any result to view full conversation
+3. Paste a YouTube link (optional) for transcript-based Q&A
+4. Use AI responses for better understanding
 
 ---
 
+## **👨‍💻 Developer**
 
-
-## **💡 Contribution & Support**  
-🔹 Found a bug? **Open an issue**  
-🔹 Want to improve the project? **Submit a pull request**  
-🔹 Need help? **Contact me**  
-
-✨ **Happy Coding!** 🚀  
+💡 This project is designed and developed by **Sailaj**, focusing on building AI-powered tools for efficient information retrieval and enhanced user interaction.
 
 ---
 
-### **📷 Preview Screenshot**  
-![Project Structure](assets/pic2.png)
-![Project Structure](assets/pic.png)
+## **💡 Contribution & Support**
+
+🔹 Found a bug? Open an issue
+🔹 Want to improve it? Submit a pull request
+🔹 Need help? Feel free to reach out
+
+✨ **Happy Coding!** 🚀
 
